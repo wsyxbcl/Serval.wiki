@@ -1,5 +1,3 @@
-# Tag-Relevant Functions
-
 ## Overview
 
 Serval is a Rust-based tool designed for camera trap data processing, specifically for preparing data for Maze and Trapper analysis workflows. This guide covers the three core tag-related functions that form the backbone of camera trap metadata management.
