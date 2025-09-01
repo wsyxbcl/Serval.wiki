@@ -79,20 +79,15 @@ serval observe /data --video     # Videos only
 Camera traps often capture multiple photos of the same animal within seconds. The capture function implements temporal independence analysis to identify unique detection "events" by grouping photos taken within a specified time window.
 
 ### Temporal Independence Logic
-```rust
-// Two detections are considered independent if:
+Two detections are considered independent if:
 1. Different species, OR
 2. Different deployment locations, OR  
 3. Time difference > x minutes (x is configurable)
-```
 
 ### Excluded Species
 By default, these tags are excluded from independence analysis:
-```rust
-const DEFAULT_EXCLUDE_TAGS: &[&str] = &[
-    "", "Blank", "Useless data", "Unidentified", 
-    "Human", "Unknown", "Blur"
-];
+```
+"", "Blank", "Useless data", "Unidentified", "Human", "Unknown", "Blur"
 ```
 
 ### Usage Examples
@@ -178,6 +173,8 @@ serval extract tags.csv --filter-type rating --value "ALL_VALUES" \
 ```
 
 ## Complete Workflow Example
+
+Tag your media files using digiKam (or Adobe, if you prefer). Storing metadata in XMP sidecar files is suggested, as it helps avoid issues with unsupported video formats and provides faster performance when handling metadata.
 
 ### 1. Initial Setup
 ```bash
