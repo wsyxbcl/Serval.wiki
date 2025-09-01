@@ -9,7 +9,7 @@ Serval is a Rust-based tool designed for camera trap data processing, specifical
 XMP is Adobe's standard for embedding metadata in digital files. In camera trap workflows, XMP files store:
 - **Species classifications** - What animals were detected
 - **Individual identifications** - Specific animal IDs 
-- **Behavioral tags** - Count, sex, body parts visible
+- **Other info** - Count, sex, body parts visible
 - **Temporal information** - When photos were taken
 - **Rating systems** - Quality assessments
 
